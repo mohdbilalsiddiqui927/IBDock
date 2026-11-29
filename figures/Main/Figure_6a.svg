@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="252pt" height="255.6pt" viewBox="0 0 252 255.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T14:08:41.833973</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 255.6 
+L 252 255.6 
+L 252 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.52 174.96 
+L 243.36 174.96 
+L 243.36 23.04 
+L 47.52 23.04 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m1e72c7c3fc" d="M 0 0 
+L 0 3 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m1e72c7c3fc" x="59.04" y="174.96" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="59.04" y="186.6872" transform="rotate(-0 59.04 186.6872)">8</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m1e72c7c3fc" x="105.12" y="174.96" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="105.12" y="186.6872" transform="rotate(-0 105.12 186.6872)">16</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m1e72c7c3fc" x="197.28" y="174.96" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="197.28" y="186.6872" transform="rotate(-0 197.28 186.6872)">32</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 7.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="145.44" y="198.3732" transform="rotate(-0 145.44 198.3732)">Vina exhaustiveness</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="mba09f08d92" d="M 0 0 
+L -3 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="174.96" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="177.5736" transform="rotate(-0 41.02 177.5736)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="155.97" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="158.5836" transform="rotate(-0 41.02 158.5836)">10</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="136.98" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="139.5936" transform="rotate(-0 41.02 139.5936)">20</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="117.99" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="120.6036" transform="rotate(-0 41.02 120.6036)">30</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="99" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="101.6136" transform="rotate(-0 41.02 101.6136)">40</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="80.01" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="82.6236" transform="rotate(-0 41.02 82.6236)">50</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="61.02" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="63.6336" transform="rotate(-0 41.02 63.6336)">60</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="42.03" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="44.6436" transform="rotate(-0 41.02 44.6436)">70</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mba09f08d92" x="47.52" y="23.04" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="41.02" y="25.6536" transform="rotate(-0 41.02 25.6536)">80</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 7.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="27.6282" y="99" transform="rotate(-90 27.6282 99)">Top-1 success (%)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 47.52 174.96 
+L 47.52 23.04 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 47.52 174.96 
+L 243.36 174.96 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 59.04 63.998824 
+L 105.12 61.764706 
+L 197.28 62.509412 
+" clip-path="url(#pa6d43318cc)" style="fill: none; stroke: #2b5aa0; stroke-width: 1.3; stroke-linecap: square"/>
+    <defs>
+     <path id="m2844644a69" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #2b5aa0"/>
+    </defs>
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m2844644a69" x="59.04" y="63.998824" style="fill: #2b5aa0; stroke: #2b5aa0"/>
+     <use xlink:href="#m2844644a69" x="105.12" y="61.764706" style="fill: #2b5aa0; stroke: #2b5aa0"/>
+     <use xlink:href="#m2844644a69" x="197.28" y="62.509412" style="fill: #2b5aa0; stroke: #2b5aa0"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 59.04 78.148235 
+L 105.12 75.169412 
+L 197.28 73.68 
+" clip-path="url(#pa6d43318cc)" style="fill: none; stroke: #18512f; stroke-width: 1.3; stroke-linecap: square"/>
+    <defs>
+     <path id="md48c6e3d52" d="M -2.25 2.25 
+L 2.25 2.25 
+L 2.25 -2.25 
+L -2.25 -2.25 
+z
+" style="stroke: #18512f; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#md48c6e3d52" x="59.04" y="78.148235" style="fill: #18512f; stroke: #18512f; stroke-linejoin: miter"/>
+     <use xlink:href="#md48c6e3d52" x="105.12" y="75.169412" style="fill: #18512f; stroke: #18512f; stroke-linejoin: miter"/>
+     <use xlink:href="#md48c6e3d52" x="197.28" y="73.68" style="fill: #18512f; stroke: #18512f; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 59.04 110.915294 
+L 105.12 107.191765 
+L 197.28 109.425882 
+" clip-path="url(#pa6d43318cc)" style="fill: none; stroke: #550022; stroke-width: 1.3; stroke-linecap: square"/>
+    <defs>
+     <path id="m4f586c231e" d="M 0 -2.25 
+L -2.25 2.25 
+L 2.25 2.25 
+z
+" style="stroke: #550022; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m4f586c231e" x="59.04" y="110.915294" style="fill: #550022; stroke: #550022; stroke-linejoin: miter"/>
+     <use xlink:href="#m4f586c231e" x="105.12" y="107.191765" style="fill: #550022; stroke: #550022; stroke-linejoin: miter"/>
+     <use xlink:href="#m4f586c231e" x="197.28" y="109.425882" style="fill: #550022; stroke: #550022; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 59.04 133.256471 
+L 105.12 119.851765 
+L 197.28 110.915294 
+" clip-path="url(#pa6d43318cc)" style="fill: none; stroke: #554400; stroke-width: 1.3; stroke-linecap: square"/>
+    <defs>
+     <path id="me0d4aa3122" d="M -0 3.181981 
+L 3.181981 0 
+L 0 -3.181981 
+L -3.181981 -0 
+z
+" style="stroke: #554400; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#me0d4aa3122" x="59.04" y="133.256471" style="fill: #554400; stroke: #554400; stroke-linejoin: miter"/>
+     <use xlink:href="#me0d4aa3122" x="105.12" y="119.851765" style="fill: #554400; stroke: #554400; stroke-linejoin: miter"/>
+     <use xlink:href="#me0d4aa3122" x="197.28" y="110.915294" style="fill: #554400; stroke: #554400; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start; fill: #1a1a1a" x="206.496" y="64.015718" transform="rotate(-0 206.496 64.015718)">Co-crystal</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start; fill: #1a1a1a" x="206.496" y="75.199694" transform="rotate(-0 206.496 75.199694)">fpocket</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start; fill: #1a1a1a" x="206.496" y="107.695688" transform="rotate(-0 206.496 107.695688)">P2Rank</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start; fill: #1a1a1a" x="206.496" y="115.671488" transform="rotate(-0 206.496 115.671488)">Blind</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start" x="4.32" y="14.442" transform="rotate(-0 4.32 14.442)">a</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m57467f0f8d" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+" style="stroke: #2b5aa0; stroke-width: 0.7"/>
+    </defs>
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m57467f0f8d" x="59.04" y="65.488235" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+     <use xlink:href="#m57467f0f8d" x="59.04" y="61.02" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+     <use xlink:href="#m57467f0f8d" x="59.04" y="65.488235" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m57467f0f8d" x="105.12" y="61.02" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+     <use xlink:href="#m57467f0f8d" x="105.12" y="61.02" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+     <use xlink:href="#m57467f0f8d" x="105.12" y="63.254118" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m57467f0f8d" x="197.28" y="63.254118" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+     <use xlink:href="#m57467f0f8d" x="197.28" y="61.02" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+     <use xlink:href="#m57467f0f8d" x="197.28" y="63.254118" style="fill: #ffffff; stroke: #2b5aa0; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m95ee0bcddd" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+" style="stroke: #18512f; stroke-width: 0.7"/>
+    </defs>
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m95ee0bcddd" x="59.04" y="76.658824" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+     <use xlink:href="#m95ee0bcddd" x="59.04" y="78.892941" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+     <use xlink:href="#m95ee0bcddd" x="59.04" y="78.892941" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m95ee0bcddd" x="105.12" y="76.658824" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+     <use xlink:href="#m95ee0bcddd" x="105.12" y="74.424706" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+     <use xlink:href="#m95ee0bcddd" x="105.12" y="74.424706" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m95ee0bcddd" x="197.28" y="74.424706" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+     <use xlink:href="#m95ee0bcddd" x="197.28" y="74.424706" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+     <use xlink:href="#m95ee0bcddd" x="197.28" y="72.190588" style="fill: #ffffff; stroke: #18512f; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_7">
+    <defs>
+     <path id="mbba6bc311c" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+" style="stroke: #550022; stroke-width: 0.7"/>
+    </defs>
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#mbba6bc311c" x="59.04" y="112.404706" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+     <use xlink:href="#mbba6bc311c" x="59.04" y="110.170588" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+     <use xlink:href="#mbba6bc311c" x="59.04" y="110.170588" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#mbba6bc311c" x="105.12" y="107.936471" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+     <use xlink:href="#mbba6bc311c" x="105.12" y="105.702353" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+     <use xlink:href="#mbba6bc311c" x="105.12" y="107.936471" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#mbba6bc311c" x="197.28" y="107.936471" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+     <use xlink:href="#mbba6bc311c" x="197.28" y="110.170588" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+     <use xlink:href="#mbba6bc311c" x="197.28" y="110.170588" style="fill: #ffffff; stroke: #550022; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_10">
+    <defs>
+     <path id="m8d8f6902f1" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+" style="stroke: #554400; stroke-width: 0.7"/>
+    </defs>
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m8d8f6902f1" x="59.04" y="125.809412" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+     <use xlink:href="#m8d8f6902f1" x="59.04" y="141.448235" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+     <use xlink:href="#m8d8f6902f1" x="59.04" y="132.511765" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_11">
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m8d8f6902f1" x="105.12" y="119.107059" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+     <use xlink:href="#m8d8f6902f1" x="105.12" y="128.043529" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+     <use xlink:href="#m8d8f6902f1" x="105.12" y="112.404706" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_12">
+    <g clip-path="url(#pa6d43318cc)">
+     <use xlink:href="#m8d8f6902f1" x="197.28" y="116.872941" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+     <use xlink:href="#m8d8f6902f1" x="197.28" y="105.702353" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+     <use xlink:href="#m8d8f6902f1" x="197.28" y="110.170588" style="fill: #ffffff; stroke: #554400; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_17">
+     <defs>
+      <path id="m8aecafd415" d="M 0 1.75 
+C 0.464105 1.75 0.909265 1.565609 1.237437 1.237437 
+C 1.565609 0.909265 1.75 0.464105 1.75 0 
+C 1.75 -0.464105 1.565609 -0.909265 1.237437 -1.237437 
+C 0.909265 -1.565609 0.464105 -1.75 0 -1.75 
+C -0.464105 -1.75 -0.909265 -1.565609 -1.237437 -1.237437 
+C -1.565609 -0.909265 -1.75 -0.464105 -1.75 0 
+C -1.75 0.464105 -1.565609 0.909265 -1.237437 1.237437 
+C -0.909265 1.565609 -0.464105 1.75 0 1.75 
+z
+" style="stroke: #8c8c8c"/>
+     </defs>
+     <g>
+      <use xlink:href="#m8aecafd415" x="122.391352" y="208.8252" style="fill: #ffffff; stroke: #8c8c8c"/>
+     </g>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 6.3px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start" x="128.691352" y="211.0302" transform="rotate(-0 128.691352 211.0302)">Individual seed</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa6d43318cc">
+   <rect x="47.52" y="23.04" width="195.84" height="151.92"/>
+  </clipPath>
+ </defs>
+</svg>
