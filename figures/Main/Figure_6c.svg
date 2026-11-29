@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="252pt" height="338.4pt" viewBox="0 0 252 338.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T14:08:42.554372</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 338.4 
+L 252 338.4 
+L 252 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 72 270 
+L 244.8 270 
+L 244.8 32.4 
+L 72 32.4 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 72 43.2 
+L 169.581176 43.2 
+L 169.581176 55.631655 
+L 72 55.631655 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 169.581176 43.2 
+L 175.68 43.2 
+L 175.68 55.631655 
+L 169.581176 55.631655 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 175.68 43.2 
+L 244.8 43.2 
+L 244.8 55.631655 
+L 175.68 55.631655 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 72 58.739568 
+L 173.647059 58.739568 
+L 173.647059 71.171223 
+L 72 71.171223 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 173.647059 58.739568 
+L 175.68 58.739568 
+L 175.68 71.171223 
+L 173.647059 71.171223 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 175.68 58.739568 
+L 244.8 58.739568 
+L 244.8 71.171223 
+L 175.68 71.171223 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 72 74.279137 
+L 171.614118 74.279137 
+L 171.614118 86.710791 
+L 72 86.710791 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 171.614118 74.279137 
+L 175.68 74.279137 
+L 175.68 86.710791 
+L 171.614118 86.710791 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 175.68 74.279137 
+L 244.8 74.279137 
+L 244.8 86.710791 
+L 175.68 86.710791 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 72 100.696403 
+L 157.383529 100.696403 
+L 157.383529 113.128058 
+L 72 113.128058 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 157.383529 100.696403 
+L 163.482353 100.696403 
+L 163.482353 113.128058 
+L 157.383529 113.128058 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 163.482353 100.696403 
+L 244.8 100.696403 
+L 244.8 113.128058 
+L 163.482353 113.128058 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 72 116.235971 
+L 161.449412 116.235971 
+L 161.449412 128.667626 
+L 72 128.667626 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 161.449412 116.235971 
+L 165.515294 116.235971 
+L 165.515294 128.667626 
+L 161.449412 128.667626 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 165.515294 116.235971 
+L 244.8 116.235971 
+L 244.8 128.667626 
+L 165.515294 128.667626 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 72 131.77554 
+L 161.449412 131.77554 
+L 161.449412 144.207194 
+L 72 144.207194 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 161.449412 131.77554 
+L 165.515294 131.77554 
+L 165.515294 144.207194 
+L 161.449412 144.207194 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 165.515294 131.77554 
+L 244.8 131.77554 
+L 244.8 144.207194 
+L 165.515294 144.207194 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 72 158.192806 
+L 126.889412 158.192806 
+L 126.889412 170.62446 
+L 72 170.62446 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 126.889412 158.192806 
+L 132.988235 158.192806 
+L 132.988235 170.62446 
+L 126.889412 170.62446 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 132.988235 158.192806 
+L 244.8 158.192806 
+L 244.8 170.62446 
+L 132.988235 170.62446 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 72 173.732374 
+L 132.988235 173.732374 
+L 132.988235 186.164029 
+L 72 186.164029 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 132.988235 173.732374 
+L 135.021176 173.732374 
+L 135.021176 186.164029 
+L 132.988235 186.164029 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 135.021176 173.732374 
+L 244.8 173.732374 
+L 244.8 186.164029 
+L 135.021176 186.164029 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 72 189.271942 
+L 130.955294 189.271942 
+L 130.955294 201.703597 
+L 72 201.703597 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 130.955294 189.271942 
+L 132.988235 189.271942 
+L 132.988235 201.703597 
+L 130.955294 201.703597 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 132.988235 189.271942 
+L 244.8 189.271942 
+L 244.8 201.703597 
+L 132.988235 201.703597 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 72 215.689209 
+L 88.263529 215.689209 
+L 88.263529 228.120863 
+L 72 228.120863 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 88.263529 215.689209 
+L 141.12 215.689209 
+L 141.12 228.120863 
+L 88.263529 228.120863 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 141.12 215.689209 
+L 244.8 215.689209 
+L 244.8 228.120863 
+L 141.12 228.120863 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 72 231.228777 
+L 94.362353 231.228777 
+L 94.362353 243.660432 
+L 72 243.660432 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 94.362353 231.228777 
+L 147.218824 231.228777 
+L 147.218824 243.660432 
+L 94.362353 243.660432 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 147.218824 231.228777 
+L 244.8 231.228777 
+L 244.8 243.660432 
+L 147.218824 243.660432 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 72 246.768345 
+L 110.625882 246.768345 
+L 110.625882 259.2 
+L 72 259.2 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 110.625882 246.768345 
+L 145.185882 246.768345 
+L 145.185882 259.2 
+L 110.625882 259.2 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 145.185882 246.768345 
+L 244.8 246.768345 
+L 244.8 259.2 
+L 145.185882 259.2 
+z
+" clip-path="url(#p54f21f5fbf)" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m14af1531c8" d="M 0 0 
+L 0 3 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m14af1531c8" x="72" y="270" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="72" y="281.7272" transform="rotate(-0 72 281.7272)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m14af1531c8" x="112.658824" y="270" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="112.658824" y="281.7272" transform="rotate(-0 112.658824 281.7272)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m14af1531c8" x="153.317647" y="270" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="153.317647" y="281.7272" transform="rotate(-0 153.317647 281.7272)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m14af1531c8" x="193.976471" y="270" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="193.976471" y="281.7272" transform="rotate(-0 193.976471 281.7272)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m14af1531c8" x="234.635294" y="270" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="234.635294" y="281.7272" transform="rotate(-0 234.635294 281.7272)">80</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 7.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle" x="158.4" y="293.554088" transform="rotate(-0 158.4 293.554088)">Complexes (n = 85)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <defs>
+       <path id="mf84ab4faa4" d="M 0 0 
+L -3 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="49.415827" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="51.884227" transform="rotate(-0 65.5 51.884227)">ex 8</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="64.955396" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="67.423796" transform="rotate(-0 65.5 67.423796)">ex 16</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="80.494964" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="82.963364" transform="rotate(-0 65.5 82.963364)">ex 32</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="106.91223" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="109.38063" transform="rotate(-0 65.5 109.38063)">ex 8</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="122.451799" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="124.920199" transform="rotate(-0 65.5 124.920199)">ex 16</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="137.991367" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="140.459767" transform="rotate(-0 65.5 140.459767)">ex 32</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="164.408633" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="166.877033" transform="rotate(-0 65.5 166.877033)">ex 8</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="179.948201" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="182.416601" transform="rotate(-0 65.5 182.416601)">ex 16</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="195.48777" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="197.95617" transform="rotate(-0 65.5 197.95617)">ex 32</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="221.905036" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="224.373436" transform="rotate(-0 65.5 224.373436)">ex 8</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="237.444604" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="239.913004" transform="rotate(-0 65.5 239.913004)">ex 16</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mf84ab4faa4" x="72" y="252.984173" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 6.8px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: end" x="65.5" y="255.452573" transform="rotate(-0 65.5 255.452573)">ex 32</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_39">
+    <path d="M 72 270 
+L 72 32.4 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 72 270 
+L 244.8 270 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="120.790588" y="50.795327" transform="rotate(-0 120.790588 50.795327)">48</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="210.24" y="50.795327" transform="rotate(-0 210.24 50.795327)">34</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="122.823529" y="66.334896" transform="rotate(-0 122.823529 66.334896)">50</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="210.24" y="66.334896" transform="rotate(-0 210.24 66.334896)">34</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="121.807059" y="81.874464" transform="rotate(-0 121.807059 81.874464)">49</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="210.24" y="81.874464" transform="rotate(-0 210.24 81.874464)">34</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'TeX Gyre Pagella', 'Palatino Linotype', 'DejaVu Serif'" transform="translate(15.48 82.411646) rotate(-90)">Co-crystal</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="114.691765" y="108.29173" transform="rotate(-0 114.691765 108.29173)">42</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="204.141176" y="108.29173" transform="rotate(-0 204.141176 108.29173)">40</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="116.724706" y="123.831299" transform="rotate(-0 116.724706 123.831299)">44</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="205.157647" y="123.831299" transform="rotate(-0 205.157647 123.831299)">39</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="116.724706" y="139.370867" transform="rotate(-0 116.724706 139.370867)">44</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="205.157647" y="139.370867" transform="rotate(-0 205.157647 139.370867)">39</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'TeX Gyre Pagella', 'Palatino Linotype', 'DejaVu Serif'" transform="translate(15.48 135.310197) rotate(-90)">fpocket</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="99.444706" y="165.788133" transform="rotate(-0 99.444706 165.788133)">27</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="188.894118" y="165.788133" transform="rotate(-0 188.894118 165.788133)">55</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="102.494118" y="181.327701" transform="rotate(-0 102.494118 181.327701)">30</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="189.910588" y="181.327701" transform="rotate(-0 189.910588 181.327701)">54</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="101.477647" y="196.86727" transform="rotate(-0 101.477647 196.86727)">29</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="188.894118" y="196.86727" transform="rotate(-0 188.894118 196.86727)">55</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'TeX Gyre Pagella', 'Palatino Linotype', 'DejaVu Serif'" transform="translate(15.48 193.316366) rotate(-90)">P2Rank</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="80.131765" y="223.284536" transform="rotate(-0 80.131765 223.284536)">8</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="192.96" y="223.284536" transform="rotate(-0 192.96 223.284536)">51</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="114.691765" y="223.240036" transform="rotate(-0 114.691765 223.240036)">26</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="83.181176" y="238.824104" transform="rotate(-0 83.181176 238.824104)">11</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="196.009412" y="238.824104" transform="rotate(-0 196.009412 238.824104)">48</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="120.790588" y="238.779604" transform="rotate(-0 120.790588 238.779604)">26</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #ffffff" x="91.312941" y="254.363673" transform="rotate(-0 91.312941 254.363673)">19</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.2px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="194.992941" y="254.363673" transform="rotate(-0 194.992941 254.363673)">49</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: middle; fill: #1a1a1a" x="127.905882" y="254.319173" transform="rotate(-0 127.905882 254.319173)">17</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'TeX Gyre Pagella', 'Palatino Linotype', 'DejaVu Serif'" transform="translate(15.48 247.025268) rotate(-90)">Blind</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start" x="4.32" y="14.442" transform="rotate(-0 4.32 14.442)">c</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_41">
+     <path d="M 112.894312 304.0038 
+L 120.454313 304.0038 
+L 120.454313 299.5938 
+L 112.894312 299.5938 
+z
+" style="fill: #2b5aa0; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_51">
+     <text style="font-size: 6.3px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start" x="122.974312" y="304.0038" transform="rotate(-0 122.974312 304.0038)">Success in all 3 seeds</text>
+    </g>
+    <g id="patch_42">
+     <path d="M 112.894312 312.250303 
+L 120.454313 312.250303 
+L 120.454313 307.840303 
+L 112.894312 307.840303 
+z
+" style="fill: #a9bbdb; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_52">
+     <text style="font-size: 6.3px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start" x="122.974312" y="312.250303" transform="rotate(-0 122.974312 312.250303)">Outcome flips between seeds</text>
+    </g>
+    <g id="patch_43">
+     <path d="M 112.894312 320.484403 
+L 120.454313 320.484403 
+L 120.454313 316.074403 
+L 112.894312 316.074403 
+z
+" style="fill: #cfcfcf; stroke: #1a1a1a; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_53">
+     <text style="font-size: 6.3px; font-family: 'Palatino Linotype', Palatino, 'TeX Gyre Pagella', 'Book Antiqua', serif; text-anchor: start" x="122.974312" y="320.484403" transform="rotate(-0 122.974312 320.484403)">Failure in all 3 seeds</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p54f21f5fbf">
+   <rect x="72" y="32.4" width="172.8" height="237.6"/>
+  </clipPath>
+ </defs>
+</svg>
